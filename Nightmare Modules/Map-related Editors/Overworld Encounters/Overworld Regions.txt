@@ -1,0 +1,64 @@
+(0,0) - NW Continent
+(1,0) - NW Continent
+(2,0) - NW Continent
+(3,0) - NE Continent
+(4,0) - NE Continent (near Ordeals)
+(5,0) - NE Continent (near Ordeals)
+(6,0) - NE Continent (Gaia)
+(7,0) - NE Continent (Gaia)
+(0,1) - NW Continent (near Caravan)
+(1,1) - Caravan/Onrac
+(2,1) - Cardia Isles/NW Continent
+(3,1) - Cardia Isles/Ordeals
+(4,1) - Near Ordeals
+(5,1) - NE Continent (Ordeals/Yahnikurm)
+(6,1) - NE Continent (Mirage Tower/Hawk's Wing)
+(7,1) - NE Continent (Hawk's Wing)
+(0,2) - NW Continent
+(1,2) - NW Continent
+(2,2) - Ocean (1 tile of land?)
+(3,2) - Cardia Isles (SE Island)
+(4,2) - Ocean
+(5,2) - Yahnikurm Desert SW
+(6,2) - Yahnikurm Desert SE
+(7,2) - NE Continent (Hawk's Wing)
+(0,3) - Ocean
+(1,3) - Ocean
+(2,3) - Ocean
+(3,3) - Ocean/Chaos Shrine
+(4,3) - Chaos Shrine/Matoya's Cave
+(5,3) - Matoya's Cave
+(6,3) - Ocean
+(7,3) - NE Continent (Lufenia)
+(0,4) - Ocean
+(1,4) - Melmond Subcontinent
+(2,4) - Melmond Subcontinent (Melmond)
+(3,4) - Dwarf Cave Area
+(4,4) - North Cornelia
+(5,4) - Cornelia/Pravoka
+(6,4) - Pravoka
+(7,4) - Pravoka Peninsula
+(0,5) - Melmond Subcontinent (Sarda's Cave)
+(1,5) - Melmond S.C. (Titan's Tunnel/Earth Cave)
+(2,5) - Melmond S.C. (Melmond/Earth Cave)
+(3,5) - Northwest Castle/Dwarf Cave
+(4,5) - South Cornelia
+(5,5) - SE Subcontinent
+(6,5) - SE Subcontinent (Ice Cave)
+(7,5) - SE Subcontinent (North Dock)
+(0,6) - Ocean/Sarda's Cave
+(1,6) - Ocean/Earth Cave
+(2,6) - Earth Cave/SW Subcontinent
+(3,6) - SW Subcontinent
+(4,6) - SW Subcontinent (Elfheim)
+(5,6) - SE S.C. (Mt. Gulg, south shore)
+(6,6) - SE S.C. (Mt. Gulg, Crescent Lake)
+(7,6) - Crescent Lake, South Dock
+(0,7) - Ocean
+(1,7) - Ocean
+(2,7) - SW Subcontinent
+(3,7) - Marsh Cave
+(4,7) - Elfheim
+(5,7) - SE Subcontinent
+(6,7) - Crescent Lake/Ryukahn Desert
+(7,7) - SE Subcontinent

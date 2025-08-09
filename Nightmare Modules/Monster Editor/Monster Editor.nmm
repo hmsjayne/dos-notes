@@ -1,0 +1,157 @@
+1
+Final Fantasy 1 Monster Editor
+0x1DE044
+195
+32
+Monster List.txt
+NULL
+
+Experience
+0
+2
+NEDU
+NULL
+
+Gold
+2
+2
+NEDU
+NULL
+
+Hitpoints
+4
+2
+NEDU
+NULL
+
+Morale
+6
+1
+NEDU
+NULL
+
+AI Byte (UNUSED)
+7
+1
+NEHU
+NULL
+
+Evasion
+8
+1
+NEDU
+NULL
+
+Defence
+9
+1
+NEDU
+NULL
+
+Number of Hits
+10
+1
+NEDU
+NULL
+
+Hit Rate
+11
+1
+NEDU
+NULL
+
+Attack
+12
+1
+NEDU
+NULL
+
+Agility
+13
+1
+NEDU
+NULL
+
+Intellect
+14
+1
+NEDU
+NULL
+
+Critical Rate
+15
+1
+NEDU
+NULL
+
+Status Attack Element
+16
+2
+NEHU
+NULL
+
+Status Inflicted
+18
+1
+NDHU
+Status Effects.txt
+
+Monster Family
+19
+1
+NEHU
+NULL
+
+Magic Defence
+20
+1
+NEDU
+NULL
+
+Unused (1)
+21
+1
+NEHU
+NULL
+
+Elemental Weakness
+22
+2
+NEHU
+NULL
+
+Elemental Resistance
+24
+2
+NEHU
+NULL
+
+Item Drop Type
+26
+1
+NDHU
+Item Type.txt
+
+Item Drop ID
+27
+1
+NEHU
+NULL
+
+Drop %
+28
+1
+NEDU
+NULL
+
+Unused
+29
+1
+NEHU
+NULL
+
+Unused
+30
+2
+NEHU
+NULL

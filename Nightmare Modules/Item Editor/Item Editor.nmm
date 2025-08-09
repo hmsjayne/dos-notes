@@ -1,0 +1,55 @@
+1
+Final Fantasy 1 Item Editor
+0x19F08C
+43
+16
+Item List.txt
+NULL
+
+Item ID/Sorting Order
+0
+2
+NEHU
+NULL
+
+Effect
+2
+1
+NDHU
+Item Effects.txt
+
+Targeting
+3
+1
+NDHU
+Targeting.txt
+
+Usage
+4
+1
+NDHU
+Usage.txt
+
+Graphic
+5
+1
+NEHU
+NULL
+
+Power
+6
+2
+NEDU
+NULL
+
+Purchase Cost
+8
+4
+NEDU
+NULL
+
+Selling Price
+12
+4
+NEDU
+NULL

@@ -1,0 +1,62 @@
+0x00 FF1&2 - Title Theme
+0x01 FF1 - Prelude
+0x02 FF1 - Opening Theme
+0x03 FF1 - Castle Cornelia
+0x04 FF1 - Main Theme
+0x05 FF1 - Sunken Shrine
+0x06 FF1 - Ice Cave
+0x07 FF1 - Town
+0x08 FF1 - Shop
+0x09 FF1 - Inn
+0x0A FF1 - Sailing Ship
+0x0B FF1 - Chaos Shrine
+0x0C FF1 - Dungeon
+0x0D FF1 - Menu Screen
+0x0E FF1 - Airship
+0x0F FF1 - Mt. Gulg
+0x10 FF1 - Flying Fortress
+0x11 FF1 - Battle
+0x12 FF1 - Victory
+0x13 FF1 - End Theme
+0x14 FF1 - Game Over
+0x15 FF1 - Save Jingle
+0x16 FF1 - Church
+0x17 FF1 - Mini Boss Battle
+0x18 FF1 - Boss Battle A
+0x19 FF1 - Boss Battle B
+0x1A FF1 - Last Battle
+0x1B FF1 - Opening Demo
+0x1C FF1 - The Lute
+0x1D FF1 - Into the Depths
+0x1E FF1 - Build That Bridge!
+0x1F FF1 - The Ruined Castle
+0x20 FF1 - Fanfare
+0x21 FF1 - Key Item Jingle
+0x22 FF1 - Restoration of the Crystals
+0x23 FF2 - Opening Theme
+0x24 FF2 - Battle Theme 1
+0x25 FF2 - Revival
+0x26 FF2 - Reunion
+0x27 FF2 - The Rebel Army
+0x28 FF2 - Town
+0x29 FF2 - Main Theme
+0x2A FF2 - Castle Pandemonium
+0x2B FF2 - The Imperial Army
+0x2C FF2 - Chocobo Theme
+0x2D FF2 - Tower of the Magi
+0x2E FF2 - Escape!
+0x2F FF2 - Ancient Castle
+0x30 FF2 - Dungeon
+0x31 FF2 - The Emperor's Rebirth
+0x32 FF2 - Victory
+0x33 FF2 - Waltz
+0x34 FF2 - The Princess's Seduction
+0x35 FF2 - Game Over
+0x36 FF2 - Fanfare
+0x37 FF2 - Join the Party!
+0x38 FF2 - Inn
+0x39 FF2 - Boss Battle Theme A
+0x3A FF2 - Boss Battle Theme B
+0x3B FF2 - Battle Theme 2
+0x3C FF2 - Finale
+0x3D FF2 - Prelude

@@ -1,0 +1,1 @@
+The modules include some tidbits that the main notes don't have, mostly to do with little details with data tables.

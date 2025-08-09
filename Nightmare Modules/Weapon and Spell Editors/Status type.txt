@@ -1,0 +1,2 @@
+Confuse Mute 	Sleep 	Stun 	Blind 	Poison 	Stone 	Death
+80	40	20	10	08	04	02	01

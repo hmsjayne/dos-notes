@@ -1,0 +1,54 @@
+0x64 FF1 - Cursor moving
+0x65 FF1 - Selecting menu option
+0x66 FF1 - Bzzt! (Improper menu action)
+0x67 FF1 - Door
+0x68 FF1 - Chest
+0x69 FF1 - Battle Start
+0x6A FF1 - Ship sailing
+0x6B FF1 - Airship propellers
+0x6C FF1 - Poison/Lava damage (field)
+0x6D FF1 - Crystal lighting 1
+0x6E FF1 - ???
+0x6F FF1 - Exiting menu
+0x70 FF1 - Airship landing
+0x71 FF1 - ???
+0x72 FF1 - Equipment change
+0x73 FF1 - Equipment removal
+0x74 FF1 - Purchase
+0x75 FF1 - ??? (in-battle?)
+0x76 FF1 - ???
+0x77 FF1 - (some stomp/crushing?)
+0x78 FF1 - Airship liftoff
+0x79 FF1 - Status curing (field)
+0x7A FF1 - Status curing 2 (field)
+0x7B FF1 - Gold Needle (field)
+0x7C FF1 - Antidote
+0x7D FF1 - Strong multi-healing (field)
+0x7E FF1 - Moderate multi-healing (field)
+0x7F FF1 - Weak multi-healing (field)
+0x80 FF1 - Strong healing (field)
+0x81 FF1 - Elixir (field)
+0x82 FF1 - Moderate healing (field)
+0x83 FF1 - Weak healing (field)
+0x84 FF1 - Matoya falling over
+0x85 FF1 - Smyth working
+0x86 FF1 - TNT blasts
+0x87 FF1 - (Some storyline sound)
+0x88 FF1 - Tingling
+0x89 FF1 - Class changing
+0x8A FF1 - Fairy escapes bottle
+0x8B FF1 - Barrel sinks below ocean
+0x8C FF1 - Earth Rod dispels barrier
+0x8D FF1 - (storyline sound)
+0x8E FF1 - Character alerted
+0x8F FF1 - Bridge builders (slow)
+0x90 FF1 - Bridge builders (fast)
+0x91 FF1 - (storyline sound)
+0x92 FF1 - Titan talking
+0x93 FF1 - Titan eats Star Ruby
+0x94 FF1 - Fairy escapes bottle 2?
+0x95 FF1 - Fairy escapes bottle 3?
+0x96 FF1 - Fairy escapes bottle 4?
+0x97 FF1 - Something small smashed
+0x98 FF1 - Shrine-y sound
+0x99 FF1 - Shrine-y sound 2

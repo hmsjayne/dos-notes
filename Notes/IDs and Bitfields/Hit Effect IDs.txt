@@ -1,0 +1,65 @@
+Hit effect and sound / hit effect color
+For unique effects, no color is given
+
+0x00 Nothing / nothing
+0x01 Nunchucks / yellow
+0x02 Nunchucks / gray
+0x03 Staff / green
+0x04 Staff / blue
+0x05 Staff / yellow
+0x06 Mace / gray
+0x07 Mace / yellow
+0x08 Mace / multicolor
+0x09 Hammer / gray
+0x0A Hammer / blue
+0x0B Thor Hammer
+0x0C Knife / gray
+0x0D Knife / blue
+0x0E Knife / multicolor
+0x0F Short Sword / gray
+0x10 Short Sword / gray&black
+0x11 Short Sword / green
+0x12 Short Sword / pink
+0x13 Sword / gray
+0x14 Sword / blue
+0x15 Sword / multicolor
+0x16 Sword / orange
+0x17 Sword / green
+0x18 Sword / yellow
+0x19 Flame Sword
+0x1A Ice Brand
+0x1B Excalibur / gray
+0x1C Axe / gray
+0x1D Axe / blue
+0x1E Greataxe / gray
+0x1F Greataxe / orange
+0x20 Short Katana / gray
+0x21 Katana / purple
+0x22 Fists / brown
+0x23 Sword / blue
+0x24 Excalibur / yellow
+0x25 Sword / green
+0x26 Staff / yellow
+0x27 Excalibur / black
+0x28 Sword / yellow&red
+0x29 Sword / black
+0x2A Short sword / yellow
+0x2B Knife / red
+0x2C Knife / yellow
+Monster attack effects now:
+0x2D Wind
+0x2E Beam
+0x2F Claws
+0x30 Big Claws
+0x31 Club
+0x32 Many Clubs
+0x33 Fists
+0x34 Chomp
+0x35 Bite
+0x36 Sword
+0x37 Short Sword
+0x38 Knife
+0x39 Hooves
+0x3A Slam
+0x3B Stinger
+0x3C Beak

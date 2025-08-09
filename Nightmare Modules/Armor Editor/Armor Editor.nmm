@@ -1,0 +1,109 @@
+1
+Final Fantasy 1 Armor Editor
+0x19FA58
+71
+28
+Armor List.txt
+NULL
+
+Sorting Order
+0
+2
+NEHU
+NULL
+
+Equip (unpromoted)
+2
+1
+NEHU
+NULL
+
+Equip (promoted)
+3
+1
+NEHU
+NULL
+
+Defence
+4
+1
+NEDU
+NULL
+
+Weight
+5
+1
+NEDU
+NULL
+
+Evade Boost
+6
+1
+NEDU
+NULL
+
+Spell Cast
+7
+1
+NDHU
+Spells.txt
+
+Elemental Resists
+8
+2
+NEHU
+NULL
+
+Strength Mod
+10
+1
+NEDS
+NULL
+
+Stamina Mod
+11
+1
+NEDS
+NULL
+
+Agility Mod
+12
+1
+NEDS
+NULL
+
+Intelligence Mod
+13
+1
+NEDS
+NULL
+
+HP Mod (%)
+14
+1
+NEDU
+NULL
+
+MP Mod (%)
+15
+1
+NEDU
+NULL
+
+Unknown
+16
+4
+NEHU
+NULL
+
+Purchase Cost
+20
+4
+NEDU
+NULL
+
+Selling Price
+24
+4
+NEDU
+NULL

@@ -1,0 +1,5 @@
+4
+0x00 Flip for PC castings
+0x01 None?
+0x02 Unknown
+0x03 Unknown 2

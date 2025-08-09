@@ -1,0 +1,60 @@
+Overworld
+Cavern of Earth
+Elven Castle
+Elfheim
+Elfheim Inn/Item Shops
+Elfheim Magic/Church
+Onrac
+Onrac Inn/Item Shop
+Onrac Magic/Church
+Sunken Shrine
+Chaos Shrine
+Chaos Temple
+Giant's Cave
+Mt. Gulg
+Crescent Lake
+Crescent Inn/Item Shops
+Crescent Magic/Church
+Sage's Cave
+Castle Cornelia
+Cornelia
+Cornelia Inn/Item Shops
+Cornelia Magic/Church
+Ice Cave
+Gaia
+Gaia Inn/Item Shops
+Gaia Magic/Church
+Citadel of Trials
+Mirage Tower
+Waterfall Cavern
+Dragon Caves
+Mt. Duergar
+Western Keep
+Marsh Cave
+Flying Fortress
+Matoya's Cave
+Pravoka
+Pravoka Inn/Item Shops
+Pravoka Magic/Church
+Melmond
+Melmond Inn/Item Shops
+Melmond Magic Shops
+Lufenia
+Lufenia Magic Shop
+Desert
+Caravan Interior
+Drawbridge
+Whisperwind Cove Entrance
+Healed Village
+Dark Forest
+Lava Shrine
+Flooded Village
+Shimmering Walkways Castle
+Cursed Village
+Undead Castle
+WW Cove - Lost Souls
+Mysidia
+Fairy Village
+Robot Village
+Floating Continent
+WW Cove - Hide&Seek Town

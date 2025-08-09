@@ -1,0 +1,12 @@
+Warrior
+Thief
+Monk
+Red Mage
+White Mage
+Black Mage
+Knight
+Ninja
+Master
+Red Wizard
+White Wizard
+Black Wizard

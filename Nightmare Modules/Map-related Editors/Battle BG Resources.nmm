@@ -1,0 +1,25 @@
+1
+FF1 Battle BG Resource Table
+0x222604
+39
+12
+Battle BG List.txt
+NULL
+
+Tile Data (Compressed) Pointer
+0
+4
+NEHU
+NULL
+
+Palette (Compressed) Pointer
+4
+4
+NEHU
+NULL
+
+TSA (Compressed) Pointer
+8
+4
+NEHU
+NULL

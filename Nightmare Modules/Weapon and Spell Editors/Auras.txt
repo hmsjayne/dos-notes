@@ -1,0 +1,13 @@
+12
+0x807C398 Yellow aura (Protect)
+0x807C3B0 Multiple images
+0x807C420 Flicker (Invis)
+0x807C494 Yellow aura (NulShock)
+0x807C4AC Red Aura (NulBlaze)
+0x807C4C4 Blue Aura (NulFrost)
+0x807C4DC Grey Aura (NulDeath)
+0x807C4F4 (NulAll)
+0x807C50C Pink Aura (Haste, NulDeath)
+0x807C524 White Aura (Slow)
+0x807C53C (Dispel)
+0x807C550 (None)

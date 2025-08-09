@@ -1,0 +1,37 @@
+Status screen effect pointers
+Pointers located at 0×030510 and 0×0302e4 influence spell usability and effects in the field.
+There are 51 pointers in each list, starting with the first white magic spell and ending with
+the 19th black magic spell (which is Teleport in stock FF1-DoS).
+
+dc050308, b0030308- Cure spells
+
+18070308, 20040308- Heal spells
+
+fc070308, 70040308- Poisona
+
+a4070308, 58040308- Life
+
+1c080308, 88040308- Stona
+
+3c080308, a6040308- Exit
+
+c8070308, 58040308- Full-Life
+
+46080308, a6040308- Teleport
+
+58080308, c6040308- No effect
+
+Status screen graphics pointers
+There are 104 pointers, beginning at 0×03a6b0, which control the graphics of each spell when
+used in the status screen. After the first 64, I don’t know what they do, but the first 32
+are the White magic spells, and the next 32 are for the Black magic spells.
+
+50a80308- Cure 54a80308- Cura 58a80308- Curaga 5ca80308- Curaja
+
+60a80308- Heal 64a80308- Healara 68a80308- Healaga 6ca80308- Life
+
+70a80308- Full-Life 74a80308- Poisona 78a80308- Stona 7ca80308- Exit
+
+80a80308- Teleport a8a80308- No Graphic
+
+— ludmeister

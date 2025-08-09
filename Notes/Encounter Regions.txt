@@ -1,0 +1,92 @@
+Chaos Shrine:
+	0x01		(Skeleton 2-4)
+	0x05		(Black Widow 1-2)
+	0x04		(Zombie 2-4)
+	0x08		(Ghoul)
+	0x07		(Gigas Worm 1-2)
+	0x83		(Wolf 4-6, Warg Wolf 0-1)
+	0x02		(Goblin Guard 1-3, Wolf 0-2, Warg Wolf 0-2, Goblin 0-2)
+	0x8E		(Goblin Guard 2-5, Werewolf 0-2)
+
+$2170E0 - Overworld normal encounters start
+....
+$2172D8 - Overworld (7,7)
+
+$2172E0 - River encounters
+$2172E8 - ? Encounters (northern rivers? unused)
+$2172F0 - Sea encounters
+
+$2172F8 - Overworld desert encounters
+$2174F8 - Overworld swamp/marsh encounters
+
+$2176F8-$2177D3: What is this stuff?
+
+$2177CC - start of dungeon-based encounter listings
+Every map in the game has a place here, though most (towns, inns etc) are empty
+(first entry is dummy map 0x0; overworld uses above listing)
+
+$2177D4 - Earth Cave B1
+$2177DC - Earth Cave B2
+$2177E4 - Earth Cave B3
+$2177EC - Earth Cave B4
+$2177F4 - Earth Cave B5
+
+-
+
+$217884 - Sunken Shrine 1F
+$21788C - Sunken Shrine 2F
+$217894 - Sunken Shrine 3Fa
+$21789C - Sunken Shrine 3Fb
+$2178A4 - Sunken Shrine 3Fc
+$2178AC - Sunken Shrine 4Fa
+$2178B4 - Sunken Shrine 4Fb
+$2178BC - Sunken Shrine 5F (unused)
+
+$2178C4 - Chaos Shrine
+$2178CC - Temple of Chaos 1F
+$2178D4 - Temple of Chaos 2F
+$2178DC - Temple of Chaos 3F
+$2178E4 - Temple of Chaos B1
+$2178EC - Temple of Chaos B2
+$2178F4 - Temple of Chaos B3
+$2178FC - Temple of Chaos B4
+$217904 - Temple of Chaos B5 (Chaos's floor - unused)
+
+$21790C - Titan's Cave
+$217914 - Mt. Gulg B1
+$21791C - Mt. Gulg B2
+$217924 - Mt. Gulg B3a
+$21792C - Mt. Gulg B3b
+$217934 - Mt. Gulg B4
+$21793C - Mt. Gulg B5
+
+(gap)
+
+$2179DC - Ice Cave B1
+$2179E4 - Ice Cave B2a
+$2179EC - Ice Cave B2b
+$2179F4 - Ice Cave B3a (small)
+$2179FC - Ice Cave B3b
+
+-
+
+$217A34 - Citadel of Trials 1F (unused)
+$217A3C - Citadel of Trials 2F
+$217A44 - Citadel of Trials 3F
+$217A4C - Mirage Tower 1F
+$217A54 - Mirage Tower 2F
+$217A5C - Mirage Tower 3F
+$217A64 - Waterfall
+
+-
+$217A8C - Northwest Castle (unused)
+$217A94 - Marsh Cave B1
+$217A9C - Marsh Cave B2
+$217AA4 - Marsh Cave B3
+$217AAC - Flying Fortress 1F
+$217AB4 - Flying Fortress 2F
+$217ABC - Flying Fortress 3F
+$217AC4 - Flying Fortress 4F
+$217ACC - Flying Fortress 5F
+
+$217C04 - Start of Soul of Chaos map encounter listings

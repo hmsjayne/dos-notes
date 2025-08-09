@@ -1,0 +1,16 @@
+
+0x08006A98: Pointer table for Soul of Chaos events
+0x080073A0: Pointer table for normal events 1
+0x08007788: Pointer table for normal events 2
+0x08007900: Pointer table for special events
+
+
+0x08007050: Map Init Events Pointer table
+-Whenever a map is loaded, the events pointed to by the map's Init Event pointer will be run.
+	-Used to e.g; disable collision for warp circle sprites, remove/add/change NPCs depending
+	on event state..
+
+0x082183B4: List of items which can be given through events
+	-Each is two bytes: one for type, second for ID
+0x08218954: List of item selection params to be used with $2183B4
+		-This is for the trading quest floor in Lifespring Grotto

@@ -1,0 +1,31 @@
+1
+FF1 Map Misc Data Editor
+0x2160D0
+212
+8
+Map List.txt
+NULL
+
+Exit Destination(s) Pointer
+0
+4
+NEHU
+NULL
+
+Music
+4
+2
+NEHU
+NULL
+
+Encounter Rate Index
+6
+1
+NDHU
+Rates.txt
+
+Unused (1)
+7
+1
+NEHU
+NULL

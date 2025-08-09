@@ -1,0 +1,5 @@
+4
+0x00 Small
+0x01 Medium
+0x02 Fiend
+0x03 Soul of Chaos Boss

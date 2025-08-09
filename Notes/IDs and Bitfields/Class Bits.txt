@@ -1,0 +1,6 @@
+0x01 Knight/Paladin
+0x02 Thief/Ninja
+0x04 Monk/Master
+0x08 Red Mage/Wizard
+0x10 White Mage/Wizard
+0x20 Black Mage/Wizard

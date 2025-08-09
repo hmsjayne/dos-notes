@@ -1,0 +1,97 @@
+1
+Final Fantasy 1 Encounter Editor
+0x2288B4
+369
+20
+NULL
+NULL
+
+Battle Configuration
+0
+1
+NDHU
+Config Types.txt
+
+Can Run?
+1
+1
+NDDU
+YesNo.txt
+
+Surprise Chance
+2
+1
+NEDU
+NULL
+
+Monster #1 Type
+4
+1
+NDHU
+Monsters.txt
+
+Monster #1 Min Amount
+5
+1
+NEDU
+NULL
+
+Monster #1 Max Amount
+6
+1
+NEDU
+NULL
+
+Monster #2 Type
+8
+1
+NDHU
+Monsters.txt
+
+Monster #2 Min Amount
+9
+1
+NEDU
+NULL
+
+Monster #2 Max Amount
+10
+1
+NEDU
+NULL
+
+Monster #3 Type
+12
+1
+NDHU
+Monsters.txt
+
+Monster #3 Min Amount
+13
+1
+NEDU
+NULL
+
+Monster #3 Max Amount
+14
+1
+NEDU
+NULL
+
+Monster #4 Type
+16
+1
+NDHU
+Monsters.txt
+
+Monster #4 Min Amount
+17
+1
+NEDU
+NULL
+
+Monster #4 Max Amount
+18
+1
+NEDU
+NULL

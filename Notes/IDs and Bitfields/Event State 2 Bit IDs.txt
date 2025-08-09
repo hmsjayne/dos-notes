@@ -1,0 +1,8 @@
+06 - SoC MP-heal fairy 1
+07 - SoC HP-drop fairy 1
+08 - SoC MP-drop fairy 1
+09 - SoC HP-heal fairy 1
+0A - SoC MP-heal fairy 2
+0B - SoC HP-drop fairy 2
+0C - SoC MP-drop fairy 2
+0D - SoC HP-heal fairy 2

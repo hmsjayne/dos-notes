@@ -1,0 +1,72 @@
+; Map initialization code for Overworld
+begin script=0x0
+    if %Flag_Ship_Visible_0x5 set goto .Label_Received_Free_Start
+    ; Set flags associated with the things you get automatically when the game starts
+    ; (i.e.: The ship and some other bits)
+    FREE_START
+
+    .Label_Received_Free_Start:
+    if %Flag_Canal_Open_0x0b unset goto .Label_Canal_Closed
+    remove_all 0x1f62
+
+    .Label_Canal_Closed:
+	if %Flag_Watched_Bridge_Credits_0x29 unset goto .Label_1_Flag_Watched_Bridge_Credits_0x29_Unset
+	remove_trigger %Event_Bridge_Credits
+
+	.Label_1_Flag_Watched_Bridge_Credits_0x29_Unset:
+	if %Flag_Airship_0x15 unset goto .Label_2_Flag_Airship_0x15_Unset
+	remove_trigger %Event_Airship_Rises_From_Ryukahn_Desert
+
+	.Label_2_Flag_Airship_0x15_Unset:
+	if %Flag_Chime_0x1f set goto .Label_3_Flag_Chime_0x1f_Set
+	db 0x2f 0x8 0x0 0x0 0xff 0xb8 0x38 0x2
+
+	.Label_3_Flag_Chime_0x1f_Set:
+	npc_update 0x4 %NPC_Castle_Cornelia_0x0
+	npc_update 0x4 %NPC_Chaos_Shrine_0x1
+	npc_update 0x4 %NPC_Elven_Castle_0x2
+	npc_update 0x4 %NPC_Citadel_of_Trials_0x3
+	npc_update 0x4 %NPC_Western_Keep_0x4
+	npc_update 0x4 %NPC_Mirage_Tower_0x5
+	end_event
+
+
+	; Put ! over party leader on map
+	load_pc_at_leader %PC_Sprite_0x0 0x1 0x1
+	hide_leader
+	wait_for_party_movement
+	db 0x23 0xc 0xff 0x20 0x8 0x0 0xf0 0xff 0xb4 0x0 0x88 0x1
+	delay 60
+	reveal_leader
+	remove_npc %PC_0x0 0x1
+
+
+; Map initialization code for Earth Cave B5
+begin script=0x5
+    if %lich_reward_flag unset goto .Label_Lich_Not_Defeated
+	remove_all %Event_Confronting_Lich
+	goto .Label_Lich_Defeated
+
+    .Label_Lich_Not_Defeated:
+	shift_npc %NPC_Lich_0xc %Param_Shift_Y_0x1 65528
+	npc_update %Param_Hide_Sprite_0x2 %NPC_Lich_0xc
+	npc_update %Param_Remove_Collision_0x4 %NPC_Lich_0xc
+	npc_update %Param_Remove_Collision_0x4 %NPC_Warp_Yellow_0xd
+	db 0x1c 0x4 0xd 0x3
+
+    .Label_Lich_Defeated:
+	if %Flag_Earth_0x11 unset goto .Label_1_Flag_Earth_0x11_Unset
+	remove_npc %NPC_Earth_Crystal_0xb 0x0
+	remove_npc %NPC_Warp_Yellow_0xd 0x0
+	npc_update %Param_Remove_Collision_0x4 %NPC_Warp_Light_Yellow_0xf
+	goto .Label_2
+
+	.Label_1_Flag_Earth_0x11_Unset:
+	npc_update %Param_Hide_Sprite_0x2 %NPC_Earth_Crystal_lit_0xe
+	npc_update %Param_Hide_Sprite_0x2 %NPC_Warp_Light_Yellow_0xf
+	npc_update %Param_Remove_Collision_0x4 %NPC_Warp_Light_Yellow_0xf
+	shift_npc %NPC_Earth_Crystal_0xb %Param_Shift_Y_0x1 65532
+	.Label_2:
+	shift_npc %NPC_Earth_Crystal_lit_0xe %Param_Shift_Y_0x1 65532
+	db 0x1c 0x4 0xf 0x3
+	end_event

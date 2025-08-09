@@ -1,0 +1,8 @@
+7
+0x00 1-9 Small monsters (3x3)
+0x01 1-2 Large, 1-6 Small
+0x02 1-4 Large
+0x03 1 Fiend-size monster
+0x04 1 Small miniboss
+0x05 1-9 Small land+flying monsters
+0x06 Dawn of Souls boss

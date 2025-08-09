@@ -1,0 +1,18 @@
+Save Files:
+Are 0xD60 bytes large.
+	$00-$23: Some weird text data...using an alternate encoding? Junk?
+	+$24: Character 1 Data
+	+$6C: Character 2 Data
+	+$B4: Character 3 Data
+	+$FC: Character 4 Data
+
+	+$40C: Gil amount
+	+$410: 
+	+$598: 	
+	+$5B4: Current map; $D4 is Game Clear
+	+$5BC: X-coord
+	+$5BE: Y-coord
+	+$5C4: current transportation mode
+		0x0 = Walking
+		0x2 = Ship
+	+$728: Story/event/chest flags

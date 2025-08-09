@@ -1,0 +1,20 @@
+$1A2D2C - $1A2D57: Player Character Default Name Pointers
+$1A2D58 - $1A2E2F: Status Effect Names
+$1A2E30 - $1A2E4C: Permanent Status Effect Names Pointer Table
+$1A2E4D - $1A3E83: Key Item/Consumable/Weapon/Armor Names
+$1A3E84 - $1A41F7: Pointer Table to the above
+
+$1A41F8 - $1A4258: Various Item Icon Text Codes...probably accessed by FF2 items dynamically
+
+$1A4259 - $1A4343: Black Spells Names Text
+$1A4344 - $1A4393: Black Spells Names Pointer Table
+$1A4394 - $1A446F: White Spells Names Text
+$1A4470 - $1A44BF: White Spells Names Pointer Table
+
+$1A44C0 - $1A4D0B: Key Terms descriptions
+$1A4D0C - $1A4D47: Key Terms descriptions pointer table
+$1A4D48 - $1A502F: Various Shop-related text
+$1A4030 - $1A510F: Various Shopping-related pointers...also has pointers to data in $1A27__ - $1A29__ range
+
+$1A5110 - $1A53AF: Config Menu - Options descriptions
+$1A53B0 - $1A53E3: Config Menu Descriptions Pointer Table

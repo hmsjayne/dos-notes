@@ -1,0 +1,2 @@
+$056D00: Coming out of menu to field?
+	57272: Gets class ID of party leader, indexes to $21608E map sprite table

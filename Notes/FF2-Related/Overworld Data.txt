@@ -1,0 +1,4 @@
+$1A53E4 - $1A63E3:
+Text index for each 4x4 quadrant on the world map, for naming the region you're in;
+will appear on pause/save menus. One byte per quadrant.
+		

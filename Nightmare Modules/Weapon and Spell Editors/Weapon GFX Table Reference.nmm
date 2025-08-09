@@ -1,0 +1,25 @@
+1
+FF 1 Weapon GFX Table Reference
+0x22318C
+65
+12
+Weapon List.txt
+NULL
+
+Tile Data Pointer
+0
+4
+NEHU
+NULL
+
+Palette Pointer
+4
+4
+NEHU
+NULL
+
+Animation Pointer?
+8
+4
+NEHU
+NULL

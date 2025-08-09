@@ -1,0 +1,61 @@
+1
+FF1 Tileset Settings Editor
+0x21DC54
+60
+36
+Tileset List.txt
+NULL
+
+TSA Pointer
+0
+4
+NEHU
+NULL
+
+Tile GFX Pointer
+4
+4
+NEHU
+NULL
+
+Main Palettes Pointer
+8
+4
+NEHU
+NULL
+
+Alternate Palettes Pointer
+12
+4
+NEHU
+NULL
+
+Tile Properties Pointer
+16
+4
+NEHU
+NULL
+
+Tile Animation Data Pointer
+20
+4
+NEHU
+NULL
+
+Tile Scrolling Data Pointer
+24
+4
+NEHU
+NULL
+
+Palette Cycling Data Pointer
+28
+4
+NEHU
+NULL
+
+Door Settings Pointer
+32
+4
+NEHU
+NULL

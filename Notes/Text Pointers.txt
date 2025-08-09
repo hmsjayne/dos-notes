@@ -1,0 +1,34 @@
+$19E650 - Key Item name/description pointers
+	+$0: Name text pointer
+	+$4: Name text pointer again?
+	+$8: Description text pointer
+
+$19E80C - Item name/description pointers
+$19EA1C - Pointer table for weapons
+$19ED28 - Pointer table for armor
+All of the above have the same three-pointer format.
+
+
+$1A1650 - Spell name/description pointers
+	$0: Name text pointer
+	$4: Description text pointer
+
+$1BE098 - Pointer to "Sea" location
+$1BE32C - Pointers to OW location names; indexed by WM sector IDs calcced from coords
+
+$1DA938 - Pointers to class names
+
+$1DB03C - Pointers to item field use text (when choosing a party member to target, etc)
+$1DB300 - Pointers to spell field use text
+
+$1DC9F8 - Pointers to element names for use in bestiary, plus Dia 'element'
+
+$1DDD38 - Monster Name Pointers 1 (Bestiary list)
+$215CAC - Monster Names 2
+$2267A4 - Monster Names 3
+$22D0D8 - Monster Names 4
+
+$210370 - Event Text Pointers B (DUMMY)
+$211770 - Event Text Pointers A
+
+$220D78 - Map params

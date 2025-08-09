@@ -1,0 +1,3 @@
+Monster data as shown in the Monster Editor module has four copies on the ROM, all of which are used.
+It would be best to change all pointers to monster data to point to a single copy, so that one need make
+changes a single time only.

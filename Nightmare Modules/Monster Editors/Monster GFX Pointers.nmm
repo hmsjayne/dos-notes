@@ -1,0 +1,25 @@
+1
+FF1 1 Monster GFX Pointers Viewer
+0x2227D8
+195
+12
+Monster List.txt
+NULL
+
+GFX Pointer (Compressed)
+0
+4
+NEHU
+NULL
+
+Palette Pointer
+4
+4
+NEHU
+NULL
+
+Tile Arrangement Pointer
+8
+4
+NEHU
+NULL

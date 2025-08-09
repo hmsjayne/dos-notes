@@ -1,0 +1,5 @@
+$08009A1C
+-First, check event ID 0x1D (Water Crystal lit); if lit remove Kraken, light crystal etc?
+	-If unlit, shift Kraken upwards a teensy bit and turn off visibility/collision
+	
+-Turn off collision for the warp sprites too

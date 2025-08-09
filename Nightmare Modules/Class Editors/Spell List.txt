@@ -1,0 +1,115 @@
+Cure
+Dia
+Protect
+Blink
+Blindna
+Silence
+Nulshock
+Invis
+Cura
+Diara
+Nulblaze
+Heal
+Poisona
+Fear
+Nulfrost
+Vox
+Curaga
+Life
+Diaga
+Healara
+Stona
+Exit
+Protera
+Invisara
+Curaja
+Diaja
+Nuldeath
+Healaga
+Full-Life
+Holy
+Nulall
+Dispel
+Fire
+Sleep
+Focus
+Thunder
+Blizzard
+Dark
+Temper
+Slow
+Fira
+Hold
+Thundara
+Focara
+Sleepra
+Haste
+Confuse
+Blizzara
+Firaga
+Scourge
+Teleport
+Slowra
+Thundaga
+Death
+Quake
+Stun
+Blizzaga
+Break
+Saber
+Blind
+Flare
+Stop
+Warp
+Kill
+Icestorm 1
+Flame 1
+Gaze (Stone)
+Gaze (Paralysis)
+Flash
+Flame 2
+Earthquake
+Gaze (Death)
+Gaze (Pain)
+Gaze (Death)
+Icestorm 2
+Flame 3
+Inferno
+Flame 4
+Stone Gas
+Mind Blast
+Poison Gas
+Thunder 1
+Deadly Gas
+Snort
+Nuke
+Ink
+Poison Darts
+Dazzle
+Tsunami
+Cyclone
+Thunder 2
+Scorch
+Stone Ray
+Excalipur
+Wind Slash
+Wave Cannon
+Tidal Wave
+Wormhole
+Comet
+Sneeze
+Acid Rain
+Potion
+Hi-Potion
+X-Potion
+Ether
+Turbo Ether
+Dry Ether
+Elixir
+Megalixir
+Remedy
+Giant's Tonic
+Faerie Tonic
+Strength Tonic
+Protect Drink
+Speed Drink

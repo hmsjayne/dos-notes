@@ -1,0 +1,14 @@
+13
+0x00 Nobody
+0x04 Monk/Master
+0x06 Nin/Mas
+0x10 White Mage/Wizard
+0x11 White/Kni
+0x18 White/Red
+0x19 White/Red/Kni
+0x1C White/Red/Mo
+0x1D White/Red/Kni/Mo
+0x20 Black Mage/Wizard
+0x28 Black/Red
+0x2A Black/Red/Nin
+0x2E Black/Red/Nin/Mo

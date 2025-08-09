@@ -1,0 +1,212 @@
+0x00 Overworld
+0x01 Earth Cave B1
+0x02 Earth Cave B2
+0x03 Earth Cave B3
+0x04 Earth Cave B4
+0x05 Earth Cave B5
+0x06 Elven Castle
+0x07 Elfheim
+0x08 Elfheim Inn
+0x09 Elfheim Weapon Shop
+0x0A Elfheim Armor Shop
+0x0B Elfheim Item Shop
+0x0C Elfheim White Magic 1
+0x0D Elfheim White Magic 2
+0x0E Elfheim Black Magic 1
+0x0F Elfheim Black Magic 2
+0x10 Elfheim Chapel
+0x11 Onrac
+0x12 Onrac Inn
+0x13 Onrac Item Shop
+0x14 Onrac White Magic
+0x15 Onrac Black Magic
+0x16 Onrac Chapel
+0x17 Sunken Shrine 1F
+0x18 Sunken Shrine 2F
+0x19 Sunken Shrine 3Fa
+0x1A Sunken Shrine 3Fb
+0x1B Sunken Shrine 3Fc
+0x1C Sunken Shrine 4Fa
+0x1D Sunken Shrine 4Fb
+0x1E Sunken Shrine 5F
+0x1F Chaos Shrine
+0x20 Chaos Temple 1F
+0x21 Chaos Temple 2F
+0x22 Chaos Temple 3F
+0x23 Chaos Temple B1
+0x24 Chaos Temple B2
+0x25 Chaos Temple B3
+0x26 Chaos Temple B4
+0x27 Chaos Temple B5
+0x28 Giant's Cave
+0x29 Mt. Gulg B1
+0x2A Mt. Gulg B2
+0x2B Mt. Gulg B3
+0x2C Mt. Gulg B3a
+0x2D Mt. Gulg B4
+0x2E Mt. Gulg B5
+0x2F Crescent Lake
+0x30 Crescent Lake Inn
+0x31 Crescent Lake Weapon Shop
+0x32 Crescent Lake Armor Shop
+0x33 Crescent Lake Item Shop
+0x34 Crescent Lake White Magic
+0x35 Crescent Lake Black Magic
+0x36 Crescent Lake Chapel
+0x37 Sage's Cave
+0x38 Castle Cornelia 1F
+0x39 Castle Cornelia 2F
+0x3A Cornelia
+0x3B Cornelia Inn
+0x3C Cornelia Weapon Shop
+0x3D Cornelia Armor Shop
+0x3E Cornelia Item Shop
+0x3F Cornelia White Magic
+0x40 Cornelia Black Magic
+0x41 Cornelia Chapel
+0x42 Cavern of Ice B1
+0x43 Cavern of Ice B2a
+0x44 Cavern of Ice B2b
+0x45 Cavern of Ice B3a
+0x46 Cavern of Ice B3b
+0x47 Gaia
+0x48 Gaia Inn
+0x49 Gaia Weapon/Armor Shop
+0x4A Gaia Item Shop
+0x4B Gaia White/Black Magic
+0x4C Gaia Chapel
+0x4D Citadel of Trials 1F
+0x4E Citadel of Trials 2F
+0x4F Citadel of Trials 3F
+0x50 Mirage Tower 1F
+0x51 Mirage Tower 2F
+0x52 Mirage Tower 3F
+0x53 Waterfall Cavern
+0x54 Dragon Caves B2
+0x55 Dragon Caves B1 (Bahamut's)
+0x56 Dragon Caves B1
+0x57 Mt. Duergar
+0x58 Western Keep
+0x59 Marsh Cave B1
+0x5A Marsh Cave B2
+0x5B Marsh Cave B3
+0x5C Flying Fortress 1F
+0x5D Flying Fortress 2F
+0x5E Flying Fortress 3F
+0x5F Flying Fortress 4F
+0x60 Flying Fortress 5F
+0x61 Matoya's Cave
+0x62 Pravoka
+0x63 Pravoka Inn
+0x64 Pravoka Weapon Shop
+0x65 Pravoka Armor Shop
+0x66 Pravoka Item Shop
+0x67 Pravoka White Magic
+0x68 Pravoka Black Magic
+0x69 Pravoka Chapel
+0x6A Melmond
+0x6B Melmond Inn
+0x6C Melmond Weapon Shop
+0x6D Melmond Armor Shop
+0x6E Melmond White Magic
+0x6F Melmond Black Magic
+0x70 Lufenia
+0x71 Lufenia White/Black Magic
+0x72 Caravan
+0x73 Caravan Interior
+0x74 Gaia White Magic 2
+0x75 Gaia Black Magic 2
+0x76 Drawbridge (cutscene)
+0x77 Ryukahn Desert (cutscene)
+0x78 Earthgift Shrine Entrance
+0x79 Hellfire Chasm Entrance
+0x7A Lifespring Grotto Entrance
+0x7B Whisperwind Cove Entrance
+0x7C WW Cove - Rivertown Item Shop
+0x7D WW Cove - Rivertown Inn
+0x7E WW Cove - Rivertown Chapel
+0x7F WW Cove - Boss Room 3 (Train)
+0x80 WW Cove - Village (Pure)
+0x81 WW Cove - Robot House 1
+0x82 WW Cove - Robot House 2
+0x83 WW Cove - Hide and Seek Town
+0x84 WW Cove - Robot House 3
+0x85 WW Cove - Robot House 4
+0x86 WW Cove - Mysidia Inn
+0x87 EG Shrine - Boss Room
+0x88 EG Shrine - Shrine Cave B1
+0x89 EG Shrine - Shrine Cave B2
+0x8A EG Shrine - Dark Forest
+0x8B EG Shrine - Endless Desert
+0x8C HF Chasm - Boss Room 1
+0x8D HF Chasm - Boss Room 2
+0x8E HF Chasm - Trespassers
+0x8F HF Chasm - Winding Waterfall Path
+0x90 HF Chasm - Scalding Bats
+0x91 HF Chasm - Firewall Maze
+0x92 HF Chasm - Rock Labyrinth
+0x93 HF Chasm - Zigzag Lavaway
+0x94 HF Chasm - Spiral Lavaway
+0x95 HF Chasm - World Map 1
+0x96 LS Grotto - Boss Room 1
+0x97 LS Grotto - Boss Room 2
+0x98 LS Grotto - Boss Room 3
+0x99 LS Grotto - Dancing Girls
+0x9A LS Grotto - Sunken Shrine 4F
+0x9B LS Grotto - Sunken Shrine 5F
+0x9C LS Grotto - Sunken Shrine Caves
+0x9D LS Grotto - Library
+0x9E LS Grotto - Open Area Temple
+0x9F LS Grotto - Room Maze Temple
+0xA0 LS Grotto - Pillar Maze Temple
+0xA1 LS Grotto - Flooded Village
+0xA2 LS Grotto - Pillar Maze Cave
+0xA3 LS Grotto - Winding Sunken Shrine
+0xA4 LS Grotto - Dark Bahamut's Challenge
+0xA5 LS Grotto - Ice Cavern
+0xA6 LS Grotto - Remote Sunken Shrine
+0xA7 LS Grotto - Flying Fortress
+0xA8 LS Grotto - Sunken Shrine 2F
+0xA9 LS Grotto - Shimmering Walkways
+0xAA WW Cove - Boss Room 1
+0xAB WW Cove - Boss Room 2
+0xAC WW Cove - Village (Cursed)
+0xAD WW Cove - Boss Room 4
+0xAE WW Cove - Undead Castle
+0xAF WW Cove - Rivertown
+0xB0 WW Cove - Lost Souls
+0xB1 WW Cove - Lava Sea
+0xB2 WW Cove - Rocky Ice Cavern
+0xB3 WW Cove - Ice Maze
+0xB4 WW Cove - Lavawhirl
+0xB5 WW Cove - Labyrinth
+0xB6 WW Cove - Mysidia
+0xB7 WW Cove - Dwarven Colony
+0xB8 WW Cove - Rock Maze
+0xB9 WW Cove - Cramped Cave
+0xBA WW Cove - "Earth Cave B3"
+0xBB WW Cove - Mined-out Cave
+0xBC WW Cove - Fairy Village
+0xBD WW Cove - X-Pillar Fortress
+0xBE WW Cove - Network Fortress
+0xBF WW Cove - Half-circle Fortress
+0xC0 WW Cove - Snake Fortress
+0xC1 WW Cove - Mr. Roboto
+0xC2 WW Cove - Waterfall Rooms
+0xC3 WW Cove - U-Cave
+0xC4 WW Cove - Honeycomb Dwarf Caves
+0xC5 WW Cove - Snaking Pillar Path
+0xC6 WW Cove - Floating Continent
+0xC7 WW Cove - Earth Tunnels
+0xC8 WW Cove - Beaver Cave
+0xC9 WW Cove - Ice Spiral
+0xCA WW Cove - Rooms of Ice
+0xCB WW Cove - Ice Loops
+0xCC WW Cove - Ice Grid
+0xCD WW Cove - Cavern of Spikes
+0xCE WW Cove - Winding Caves
+0xCF WW Cove - Corridor of Rooms
+0xD0 WW Cove - Marshy Loop
+0xD1 WW Cove - Hide and Seek
+0xD2 HF Chasm - World Map 2
+0xD3 HF Chasm - World Map 3

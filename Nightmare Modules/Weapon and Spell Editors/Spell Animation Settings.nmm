@@ -1,0 +1,31 @@
+1
+FF 1 Spell Animations Editor
+0x1BE540
+116
+16
+Spell List.txt
+NULL
+
+Mode
+0
+1
+NDHU
+Animation Options.txt
+
+Animation Script Pointer
+4
+4
+NEHU
+NULL
+
+Tile Data Pointer
+8
+4
+NEHU
+NULL
+
+Palette Pointer
+12
+4
+NEHU
+NULL

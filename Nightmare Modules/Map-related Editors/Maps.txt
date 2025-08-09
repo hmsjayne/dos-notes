@@ -1,0 +1,212 @@
+Nothing / Overworld
+Cavern of Earth B1
+Cavern of Earth B2
+Cavern of Earth B3
+Cavern of Earth B4
+Cavern of Earth B5
+Elven Castle
+Elfheim
+Elfheim Inn
+Elfheim Weapon Shop
+Elfheim Armor Shop
+Elfheim Item Shop
+Elfheim White Magic 1
+Elfheim White Magic 2
+Elfheim Black Magic 1
+Elfheim Black Magic 2
+Elfheim Chapel
+Onrac
+Onrac Inn
+Onrac Item Shop
+Onrac White Magic
+Onrac Black Magic
+Onrac Chapel
+Sunken Shrine 1F
+Sunken Shrine 2F
+Sunken Shrine 3Fa
+Sunken Shrine 3Fb
+Sunken Shrine 3Fc
+Sunken Shrine 4Fa
+Sunken Shrine 4Fb
+Sunken Shrine 5F
+Chaos Shrine
+Chaos Temple 1F
+Chaos Temple 2F
+Chaos Temple 3F
+Chaos Temple B1
+Chaos Temple B2
+Chaos Temple B3
+Chaos Temple B4
+Chaos Temple B5
+Giant's Cave
+Mt. Gulg B1
+Mt. Gulg B2
+Mt. Gulg B3
+Mt. Gulg B3a
+Mt. Gulg B4
+Mt. Gulg B5
+Crescent Lake
+Crescent Lake Inn
+Crescent Lake Weapon Shop
+Crescent Lake Armor Shop
+Crescent Lake Item Shop
+Crescent Lake White Magic
+Crescent Lake Black Magic
+Crescent Lake Chapel
+Sage's Cave
+Castle Cornelia 1F
+Castle Cornelia 2F
+Cornelia
+Cornelia Inn
+Cornelia Weapon Shop
+Cornelia Armor Shop
+Cornelia Item Shop
+Cornelia White Magic
+Cornelia Black Magic
+Cornelia Chapel
+Cavern of Ice B1
+Cavern of Ice B2a
+Cavern of Ice B2b
+Cavern of Ice B3a
+Cavern of Ice B3b
+Gaia
+Gaia Inn
+Gaia Weapon/Armor Shop
+Gaia Item Shop
+Gaia White/Black Magic
+Gaia Chapel
+Citadel of Trials 1F
+Citadel of Trials 2F
+Citadel of Trials 3F
+Mirage Tower 1F
+Mirage Tower 2F
+Mirage Tower 3F
+Waterfall Cavern
+Dragon Caves B2
+Dragon Caves B1 (Bahamut's)
+Dragon Caves B1
+Mt. Duergar
+Western Keep
+Marsh Cave B1
+Marsh Cave B2
+Marsh Cave B3
+Flying Fortress 1F
+Flying Fortress 2F
+Flying Fortress 3F
+Flying Fortress 4F
+Flying Fortress 5F
+Matoya's Cave
+Pravoka
+Pravoka Inn
+Pravoka Weapon Shop
+Pravoka Armor Shop
+Pravoka Item Shop
+Pravoka White Magic
+Pravoka Black Magic
+Pravoka Chapel
+Melmond
+Melmond Inn
+Melmond Weapon Shop
+Melmond Armor Shop
+Melmond White Magic
+Melmond Black Magic
+Lufenia
+Lufenia White/Black Magic
+Caravan
+Caravan Interior
+Gaia White Magic 2
+Gaia Black Magic 2
+Drawbridge (cutscene)
+Ryukahn Desert (cutscene)
+Earthgift Shrine Entrance
+Hellfire Chasm Entrance
+Lifespring Grotto Entrance
+Whisperwind Cove Entrance
+WW Cove - Rivertown Item Shop
+WW Cove - Rivertown Inn
+WW Cove - Rivertown Chapel
+WW Cove - Boss Room 3 (Train)
+WW Cove - Village (Pure)
+WW Cove - Robot House 1
+WW Cove - Robot House 2
+WW Cove - Hide and Seek Town
+WW Cove - Robot House 3
+WW Cove - Robot House 4
+WW Cove - Mysidia Inn
+EG Shrine - Boss Room
+EG Shrine - Shrine Cave B1
+EG Shrine - Shrine Cave B2
+EG Shrine - Dark Forest
+EG Shrine - Endless Desert
+HF Chasm - Boss Room 1
+HF Chasm - Boss Room 2
+HF Chasm - Trespassers
+HF Chasm - Winding Waterfall Path
+HF Chasm - Scalding Bats
+HF Chasm - Firewall Maze
+HF Chasm - Rock Labyrinth
+HF Chasm - Zigzag Lavaway
+HF Chasm - Spiral Lavaway
+HF Chasm - World Map 1
+LS Grotto - Boss Room 1
+LS Grotto - Boss Room 2
+LS Grotto - Boss Room 3
+LS Grotto - Dancing Girls
+LS Grotto - Sunken Shrine 4F
+LS Grotto - Sunken Shrine 5F
+LS Grotto - Sunken Shrine Caves
+LS Grotto - Library
+LS Grotto - Open Area Temple
+LS Grotto - Room Maze Temple
+LS Grotto - Pillar Maze Temple
+LS Grotto - Flooded Village
+LS Grotto - Pillar Maze Cave
+LS Grotto - Winding Sunken Shrine
+LS Grotto - Dark Bahamut's Challenge
+LS Grotto - Ice Cavern
+LS Grotto - Remote Sunken Shrine
+LS Grotto - Flying Fortress
+LS Grotto - Sunken Shrine 2F
+LS Grotto - Shimmering Walkways
+WW Cove - Boss Room 1
+WW Cove - Boss Room 2
+WW Cove - Village (Cursed)
+WW Cove - Boss Room 4
+WW Cove - Undead Castle
+WW Cove - Rivertown
+WW Cove - Lost Souls
+WW Cove - Lava Sea
+WW Cove - Rocky Ice Cavern
+WW Cove - Ice Maze
+WW Cove - Lavawhirl
+WW Cove - Labyrinth
+WW Cove - Mysidia
+WW Cove - Dwarven Colony
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - Honeycomb Dwarf Caves
+WW Cove - Snaking Pillar Path
+WW Cove - Floating Continent
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - 
+WW Cove - Marshy Loop
+WW Cove - Hide and Seek
+HF Chasm - World Map 2
+HF Chasm - World Map 3

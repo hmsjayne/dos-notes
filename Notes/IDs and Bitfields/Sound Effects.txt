@@ -1,0 +1,534 @@
+0x64 FF1 - Cursor moving
+0x65 FF1 - Cursor selection
+0x66 FF1 - Bzzt! (Improper menu action)
+0x67 FF1 - Door
+0x68 FF1 - Chest
+0x69 FF1 - Encounter
+0x6A FF1 - Ocean
+0x6B FF1 - Airship propellers
+0x6C FF1 - Damage Floor
+0x6D FF1 - Crystal white-out
+0x6E FF1 - Open Window
+0x6F FF1 - Cancel/Exit
+0x70 FF1 - Airship landing
+0x71 FF1 - Close Window
+0x72 FF1 - Equipment change
+0x73 FF1 - Equipment removal
+0x74 FF1 - Purchase/Cashier
+0x75 FF1 - Teleport
+0x76 FF1 - Exit
+0x77 FF1 - Canal explosion
+0x78 FF1 - Airship takeoff
+0x79 FF1 - Full-Life (field)
+0x7A FF1 - Life (field)
+0x7B FF1 - Stona (field)
+0x7C FF1 - Poisona (field)
+0x7D FF1 - Healaga (field)
+0x7E FF1 - Healara (field)
+0x7F FF1 - Heal (field)
+0x80 FF1 - Curaja (field)
+0x81 FF1 - Curaga (field)
+0x82 FF1 - Cura (field)
+0x83 FF1 - Cure (field)
+0x84 FF1 - Matoya tripping
+0x85 FF1 - Nerrick working
+0x86 FF1 - Titan footsteps
+0x87 FF1 - Orb of Chaos glows
+0x88 FF1 - Class change
+0x89 FF1 - Class change (light)
+0x8A FF1 - Fairy flies 1
+0x8B FF1 - Barrel sinks below ocean
+0x8C FF1 - Item Event (Earth Rod)
+0x8D FF1 - Church Resurrection
+0x8E FF1 - Character alerted
+0x8F FF1 - Bridge builders (slow)
+0x90 FF1 - Bridge builders (fast)
+0x91 FF1 - Bridge builders ?
+0x92 FF1 - Titan talking
+0x93 FF1 - Titan eats Star Ruby
+0x94 FF1 - Fairy flies 2
+0x95 FF1 - Fairy flies 3
+0x96 FF1 - Fairy flies 4
+0x97 FF1 - Trap Door
+0x98 FF1 - Crystals Unite
+0x99 FF1 - Crystals Revolve
+0x9A FF1 - Crystals Disappear
+0x9B FF1 - Wind
+0x9C FF1 - Smyth Forges Excalibur
+0x9D FF1 - Crystal shining
+0x9E FF1 - Crystal flashing
+0x9F FF1 - Crystal Revival
+0xA0 FF1 - Airship Get
+0xA1 FF1 - Levistone flashing
+0xA2 FF1 - Save Complete!
+0xA3 FF1 - Black Magic Casting
+0xA4 FF1 - White Magic Casting
+0xA5 FF1 - Hit (Nunchaku)
+0xA6 FF1 - Hit (Staff)
+0xA7 FF1 - Hit (Medium Staff - unused?)
+0xA8 FF1 - Hit (Hammer)
+0xA9 FF1 - Hit (Thor Hammer)
+0xAA FF1 - Hit (Knife)
+0xAB FF1 - Hit (Small Sword)
+0xAC FF1 - Hit (Sword)
+0xAD FF1 - Hit (Axe)
+0xAE FF1 - Hit (Heavy Axe)
+0xAF FF1 - Hit (Ice Sword)
+0xB0 FF1 - Hit (Flame Sword)
+0xB1 FF1 - Hit (Excalibur)
+0xB2 FF1 - Hit (Katana)
+0xB3 FF1 - Hit (Masamune)
+0xB4 FF1 - Hit (Fists)
+0xB5 FF1 - Chaos Dies
+0xB6 FF1 - Cure
+0xB7 FF1 - Cura
+0xB8 FF1 - Curaga
+0xB9 FF1 - Curaja
+0xBA FF1 - Heal
+0xBB FF1 - Healara
+0xBC FF1 - Healaga
+0xBD FF1 - Dia
+0xBE FF1 - Diara
+0xBF FF1 - Diaga
+0xC0 FF1 - Diaja
+0xC1 FF1 - Life
+0xC2 FF1 - Full-Life
+0xC3 FF1 - Invis
+0xC4 FF1 - Invisara 1
+0xC5 FF1 - Protect
+0xC6 FF1 - Protera 1
+0xC7 FF1 - NulShock
+0xC8 FF1 - NulBlaze
+0xC9 FF1 - NulFrost
+0xCA FF1 - NulDeath
+0xCB FF1 - NulAll
+0xCC FF1 - Blink
+0xCD FF1 - Blindna
+0xCE FF1 - Silence
+0xCF FF1 - Poisona
+0xD0 FF1 - Fear
+0xD1 FF1 - Vox
+0xD2 FF1 - Stona
+0xD3 FF1 - Protera 2
+0xD4 FF1 - Holy
+0xD5 FF1 - Dispel
+0xD6 FF1 - Fire
+0xD7 FF1 - Fira
+0xD8 FF1 - Firaga
+0xD9 FF1 - Thunder
+0xDA FF1 - Thundara
+0xDB FF1 - Thundaga
+0xDC FF1 - Blizzard
+0xDD FF1 - Blizzara
+0xDE FF1 - Blizzaga
+0xDF FF1 - Sleep
+0xE0 FF1 - Sleepra
+0xE1 FF1 - Focus
+0xE2 FF1 - Focara
+0xE3 FF1 - Slow
+0xE4 FF1 - Slowra
+0xE5 FF1 - Death
+0xE6 FF1 - Dark
+0xE7 FF1 - Kill 1
+0xE8 FF1 - Temper
+0xE9 FF1 - Hold
+0xEA FF1 - Haste
+0xEB FF1 - Confuse
+0xEC FF1 - Scourge
+0xED FF1 - Stun
+0xEE FF1 - Break
+0xEF FF1 - Saber
+0xF0 FF1 - Blind
+0xF1 FF1 - Flare
+0xF2 FF1 - Stop
+0xF3 FF1 - Warp
+0xF4 FF1 - Hit (Wind)
+0xF5 FF1 - Hit (Beam)
+0xF6 FF1 - Hit (Claws)
+0xF7 FF1 - Hit (Big Claws)
+0xF8 FF1 - Hit (Chomp)
+0xF9 FF1 - Hit (Bite)
+0xFA FF1 - Hit (Hooves)
+0xFB FF1 - Hit (Body Slam)
+0xFC FF1 - Hit (Stinger)
+0xFD FF1 - Hit (Beak)
+0xFE FF1 - Monster Death
+0xFF FF1 - Icestorm 1
+0x100 FF1 - Flame 1
+0x101 FF1 - Gaze (Stone)
+0x102 FF1 - Gaze (Paralysis)
+0x103 FF1 - Mind Blast 2
+0x104 FF1 - (smashing?)
+0x105 FF1 - Gaze (Banish)
+0x106 FF1 - Gaze (Damage)
+0x107 FF1 - Gaze (base)
+0x108 FF1 - Icestorm 2
+0x109 FF1 - Fire jet
+0x10A FF1 - Fireballs
+0x10B FF1 - Stone Gas
+0x10C FF1 - Mind Blast 1
+0x10D FF1 - Poison Gas
+0x10E FF1 - Thunderbolt
+0x10F FF1 - Deadly Gas
+0x110 FF1 - Snort
+0x111 FF1 - Nuke
+0x112 FF1 - Ink
+0x113 FF1 - Poison Darts
+0x114 FF1 - Boss Death
+0x115 FF1 - Fiend Death loop
+0x116 FF1 - Player flees
+0x117 FF1 - Fiend Death start
+0x118 FF1 - Monster flees
+0x119 FF1 - (unknown)
+0x11A FF1 - (warp/'ting' sfx)
+0x11B FF1 - Rejuvenation
+0x11C FF1 - Echoing warp
+0x11D (muffled tap)
+0x11E FF1 - (quiet sound)
+0x11F FF1 - Up-and-down magic
+0x120 FF1 - Rising magic sfx
+0x121 FF1 - Ghostly magic sfx
+0x122 FF1 - Percussive magic sfx
+0x123 FF1 - Eerie/breaking magic sfx
+0x124 FF1 - Purifying sfx
+0x125 FF1 - Shield blocking
+0x126 FF1 - Flash
+0x127 FF1 - Invisara 2
+0x128 FF1 - Small digging sfx
+0x129 FF1 - Healing sfx
+0x12A FF1 - More healing sfx
+0x12B FF1 - Teleport/Exit 1
+0x12C FF1 - Teleport 2
+0x12D FF1 - Ordeals warp
+0x12E FF1 - Ordeals pillar warp
+0x12F FF1 - Magic unsealing sfx
+0x130 FF1 - Ghostly blowing away
+0x131 FF1 - Ghostly sfx
+0x132 FF1 - Small destruction sfx
+0x133 FF1 - Cape/Cloak blocking
+0x134 FF1 - Shining sfx
+0x135 FF1 - (?)
+0x136 FF1 - Fading sfx
+0x137 FF1 - Quiet disturbance sfx
+0x138 (muffled tap)
+0x139 FF1 - Thundaga (shortened)
+0x13A FF1 - Inferno
+0x13B FF1 - Tsunami
+0x13C FF1 - Cyclone
+0x13D (muffled tap)
+0x13E FF1 - Distant waves sfx
+0x13F FF1 - Wave crash
+0x140 (muffled tap)
+0x141 FF1 - Electric charge
+0x142 FF1 - Electric sfx
+0x143 FF1 - Scorch
+0x144 FF1 - Stone Ray
+0x145 FF1 - Wind Slash
+0x146 FF1 - Wave Cannon
+0x147 FF1 - Tidal Wave
+0x148 FF1 - Wormhole
+0x149 FF1 - Comet
+0x14A FF1 - Sneeze
+0x14B FF1 - Acid Rain
+0x14C FF1 - Cyclone 2
+0x14D FF1 - Tonic
+0x14E (short tap)
+0x14F (muffled tap)
+0x150 (muffled tap)
+0x151 (muffled tap)
+0x152 (muffled tap)
+0x153 (muffled tap)
+0x154 (muffled tap)
+0x155 (muffled tap)
+0x156 (muffled tap)
+0x157 (muffled tap)
+0x158 (muffled tap)
+0x159 (muffled tap)
+0x15A (muffled tap)
+0x15B (muffled tap)
+0x15C (muffled tap)
+0x15D (muffled tap)
+0x15E FF2 - Cursor moving
+0x15F FF2 - Cursor selection
+0x160 FF2 - Exiting menu
+0x161 FF2 - Bzzt!
+0x162 FF2 - Equipment purchase
+0x163 FF2 - Wearing equipment
+0x164 FF2 - Removing equipment
+0x165 FF2 - Save
+0x166 FF2 - Tiny chime
+0x167 FF2 - Minwu heals Firion
+0x168 FF2 - Key Term mentioned
+0x169 FF2 - Key Term learned
+0x16A FF2 - Chest opening
+0x16B FF2 - Item found
+0x16C FF2 - (muffled thump)
+0x16D FF2 - (some healing sound)
+0x16E FF2 - 
+0x16F FF2 - 
+0x170 FF2 - 
+0x171 FF2 - 
+0x172 FF2 - 
+0x173 FF2 - 
+0x174 FF2 - 
+0x175 FF2 - 
+0x176 FF2 - Airship takeoff
+0x177 FF2 - Airship landing
+0x178 FF2 - Airship flying
+0x179 FF2 - Airship flying away
+0x17A FF2 - 
+0x17B FF2 - 
+0x17C FF2 - 
+0x17D FF2 - 
+0x17E FF2 - 
+0x17F FF2 - (series of explosions)
+0x180 FF2 - (Dreadnought flying?)
+0x181 FF2 -
+0x182 FF2 - 
+0x183 FF2 - 
+0x184 FF2 - 
+0x185 FF2 - 
+0x186 FF2 - 
+0x187 FF2 - Airship passing by
+0x188 FF2 - 
+0x189 FF2 - Chocobo
+0x18A FF2 - 
+0x18B FF2 - 
+0x18C FF2 - Dreadnought alarm
+0x18D FF2 - Dreadnought explosion 1?
+0x18E FF2 - Dreadnought explosion 2?
+0x18F FF2 - Dreadnought explosion 3?
+0x190 FF2 - 
+0x191 FF2 - (Ocean waves?)
+0x192 FF2 - Bars extend?
+0x193 FF2 - 
+0x194 FF2 - Egg sinks into pool
+0x195 FF2 - 
+0x196 FF2 - 
+0x197 FF2 - 
+0x198 FF2 - 
+0x199 FF2 - 
+0x19A FF2 - 
+0x19B FF2 - 
+0x19C FF2 - 
+0x19D FF2 - 
+0x19E FF2 - Magician's Tower unsealed?
+0x19F FF2 - Minwu spirit bomb?
+0x1A0 FF1 - 
+0x1A1 FF1 - Fiend Orb breaks
+0x1A2 FF2 - 
+0x1A3 FF2 - 
+0x1A4 FF2 - 
+0x1A5 FF2 - 
+0x1A6 FF2 - 
+0x1A7 FF2 - Entering Cyclone
+0x1A8 FF2 - 
+0x1A9 FF2 - 
+0x1AA FF2 - 
+0x1AB FF2 - 
+0x1AC FF2 - 
+0x1AD FF2 - 
+0x1AE FF2 - 
+0x1AF FF2 - 
+
+0x1B8 FF2 - Borghen laughing
+
+0x1C6 FF2 - Dreadnought chases airship?
+0x1C7 FF2 - Dreadnought chases airship?
+
+0x1CE FF2 - Enemy runs
+0x1CF FF2 - Enemy defeated
+0x1D0 FF2 - Miniboss defeated
+0x1D1 FF2 - Boss defeated
+0x1D2 FF2 - Emperor defeated
+
+
+
+0x1E1 FF2 - Gaia Blade hit(?)
+0x1E2 FF2 - Flame Sword hit
+0x1E3 FF2 - Ice Brand hit
+0x1E4 FF2 - Defender hit
+0x1E5 FF2 - Sun Sword hit
+0x1E6 FF2 - Excalibur hit
+0x1E7 FF2 - Masamune hit
+0x1E8 FF2 - Axe hit
+0x1E9 FF2 - Battle Axe hit
+0x1EA FF2 - Mythril Axe hit
+0x1EB FF2 - Demon Axe hit
+0x1EC FF2 - Ogrekiller hit
+0x1ED FF2 - Poison Axe hit
+0x1EE FF2 - Rune Axe hit
+
+0x1F6 FF2 - Staff hit
+0x1F7 FF2 - Mace hit
+0x1F8 FF2 - Mythril Mace hit
+0x1F9 FF2 - Werebuster hit
+0x1FA FF2 - Mage's Staff hit
+0x1FB FF2 - Wizard's Staff hit
+0x1FC FF2 - Healing Staff hit?
+0x1FD FF2 - Diamond Mace hit?
+0x1FE FF2 - Javelin hit
+0x1FF FF2 - Spear hit
+0x200 FF2 - Mythril Spear hit
+0x201 FF2 - Demon Spear hit
+0x202 FF2 - Flame Lance hit
+0x203 FF2 - Ice Lance hit
+0x204 FF2 - ?
+0x205 FF2 - ?
+0x206 FF2 - Thunder Spear hit?
+0x207 FF2 - 
+0x208 FF2 - 
+0x209 FF2 - 
+0x20A FF2 - 
+0x20B FF2 - 
+0x20C FF2 - 
+0x20D FF2 - Monster hit A (1x)
+0x20E FF2 - Monster hit A (2x)
+0x20F FF2 - Monster hit A (3x)
+
+0x217 FF2 - Monster hit (sword/spear)
+
+0x21F FF2 - White Magic casting
+0x220 FF2 - White Magic casting (super)
+0x221 FF2 - Black Magic casting
+0x222 FF2 - Black Magic casting (super)
+0x223 FF2 - Cure 1
+0x224 FF2 - Cure 2
+0x225 FF2 - Cure 3
+0x226 FF2 - Cure 4
+0x227 FF2 - Life A
+0x228 FF2 - Life B
+0x229 FF2 - Basuna (ST)
+0x22A FF2 - Basuna (MT)
+0x22B FF2 - Esuna (ST)
+0x22C FF2 - Esuna (MT)
+0x22D FF2 - Barrier (ST)
+0x22E FF2 - Barrier (MT)
+0x230 FF2 - Blink (ST)
+0x231 FF2 - Blink (MT)
+0x232 FF2 - Protect (ST)
+0x233 FF2 - Protect (MT)
+0x234 FF2 - Shell (ST)
+0x235 FF2 - Shell (MT)
+0x236 FF2 - Wall (ST)
+0x237 FF2 - Wall (MT)
+0x238 FF2 - Dispel effect?
+0x239 FF2 - Mini (ST)
+0x23A FF2 - Mini (MT)
+0x23B FF2 - ?
+0x23C FF2 - Silence (ST)
+0x23D FF2 - Silence (MT)
+0x23E FF2 - Sap (ST)
+0x23F FF2 - Sap (MT)
+0x240 FF2 - Fog (ST)
+0x241 FF2 - Fog (MT)
+0x242 FF2 - Slow (ST)
+0x243 FF2 - Slow (MT)
+0x244 FF2 - Swap
+0x245 FF2 - Fear (ST)
+0x246 FF2 - Fear (MT)
+0x247 FF2 - Teleport (ST)
+0x248 FF2 - Teleport (MT)
+0x249 FF2 - Holy 1 (ST)
+0x24A FF2 - Holy 1 (MT)
+0x24B FF2 - Holy 2 (ST)
+0x24C FF2 - Holy 2 (MT)
+0x24D FF2 - Holy 3 (ST)
+0x24E FF2 - Holy 3 (MT)
+0x24F FF2 - Holy 4 (ST)
+0x250 FF2 - Holy 4 (MT)
+0x251 FF2 - Ultima 1 (ST)
+0x252 FF2 - Ultima 1 (MT)
+0x253 FF2 - Ultima 2 (ST)
+0x254 FF2 - Ultima 2 (MT)
+0x255 FF2 - Ultima 3 (ST)
+0x256 FF2 - Ultima 3 (MT)
+0x257 FF2 - Ultima 4 (ST)
+0x258 FF2 - Ultima 4 (MT)
+0x259 FF2 - One ailment healed
+0x25A FF2 - Two ailments healed
+0x25B FF2 - Three ailments healed
+0x25C FF2 - Four ailments healed
+0x25D FF2 - Five ailments healed
+0x25E FF2 - Six ailments healed
+0x25F FF2 - Fire 1 (ST)
+0x260 FF2 - Fire 1 (MT)
+0x261 FF2 - Fire 2 (ST)
+0x262 FF2 - Fire 2 (MT)
+0x263 FF2 - Fire 3 (ST)
+0x264 FF2 - Fire 3 (MT)
+0x265 FF2 - Fire 4 (ST)
+0x266 FF2 - Fire 4 (MT)
+0x267 FF2 - Thunder 1 (ST)
+0x268 FF2 - Thunder 1 (MT)
+0x269 FF2 - Thunder 2 (ST)
+0x26A FF2 - Thunder 2 (MT)
+0x26B FF2 - Thunder 3 (ST)
+0x26C FF2 - Thunder 3 (MT)
+0x26D FF2 - Thunder 4 (ST)
+0x26E FF2 - Thunder 4 (MT)
+0x26F FF2 - Blizzard 1 (ST)
+0x270 FF2 - Blizzard 1 (MT)
+0x271 FF2 - Blizzard 2 (ST)
+0x272 FF2 - Blizzard 2 (MT)
+0x273 FF2 - Blizzard 3 (ST)
+0x274 FF2 - Blizzard 3 (MT)
+0x275 FF2 - Blizzard 4 (ST)
+0x276 FF2 - Blizzard 4 (MT)
+0x277 FF2 - Scourge 1 (ST)
+0x278 FF2 - Scourge 1 (MT)
+0x279 FF2 - Scourge 2 (ST)
+0x27A FF2 - Scourge 2 (MT)
+0x27B FF2 - Scourge 3 (ST)
+0x27C FF2 - Scourge 3 (MT)
+0x27D FF2 - Scourge 4 (ST)
+0x27E FF2 - Scourge 4 (MT)
+0x27F FF2 - Drain 1 (ST)
+0x280 FF2 - Drain 1 (MT)
+0x281 FF2 - Drain 2 (ST)
+0x282 FF2 - Drain 2 (MT)
+0x283 FF2 - Osmose 1 (ST)
+0x284 FF2 - Osmose 1 (MT)
+0x285 FF2 - Osmose 2 (ST)
+0x286 FF2 - Osmose 2 (MT)
+0x287 FF2 - Flare 1 (ST)
+0x288 FF2 - Flare 1 (MT)
+0x289 FF2 - Flare 2 (ST)
+0x28A FF2 - Flare 2 (MT)
+0x28B FF2 - Flare 3 (ST)
+0x28C FF2 - Flare 3 (MT)
+0x28D FF2 - Flare 4 (ST)
+0x28E FF2 - Flare 4 (MT)
+0x28F FF2 - Sleep (ST)
+0x290 FF2 - Sleep (MT)
+0x291 FF2 - Stun (ST)
+0x292 FF2 - Stun (MT)
+0x293 FF2 - Stop (ST)
+0x294 FF2 - Stop (MT)
+0x295 FF2 - Confuse (ST)
+0x296 FF2 - Confuse (MT)
+0x297 FF2 - Blind (ST)
+0x298 FF2 - Blind (MT)
+0x299 FF2 - ?
+0x29A FF2 - Curse (ST)
+0x29B FF2 - Curse (MT)
+0x29C FF2 - Toad (ST)
+0x29D FF2 - Toad (MT)
+0x29E FF2 - Break (ST)
+0x29F FF2 - Break (MT)
+0x2A0 FF2 - Death (ST)
+0x2A1 FF2 - Death (MT)
+0x2A2 FF2 - Warp (ST)
+0x2A3 FF2 - Warp (MT)
+0x2A4 FF2 - Berserk (ST)
+0x2A5 FF2 - Berserk (MT)
+0x2A6 FF2 - Haste (ST)
+0x2A7 FF2 - Haste (MT)
+0x2A8 FF2 - Haste (MT - enemies)
+0x2A9 FF2 - Aura (ST)
+0x2AA FF2 - Aura (MT)
+0x2AB FF2 - 
+0x2AC FF2 - 
+0x2AD FF2 - 
+0x2AE FF2 - 
+0x2AF FF2 - 

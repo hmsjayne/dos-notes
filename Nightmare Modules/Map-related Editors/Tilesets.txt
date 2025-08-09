@@ -1,0 +1,61 @@
+60
+0x00 Overworld
+0x01 Cavern of Earth
+0x02 Elven Castle
+0x03 Elfheim
+0x04 Elfheim Inn/Item Shops
+0x05 Elfheim Magic/Church
+0x06 Onrac
+0x07 Onrac Inn/Item Shop
+0x08 Onrac Magic/Church
+0x09 Sunken Shrine
+0x0A Chaos Shrine
+0x0B Chaos Temple
+0x0C Giant's Cave
+0x0D Mt. Gulg
+0x0E Crescent Lake
+0x0F Crescent Inn/Item Shops
+0x10 Crescent Magic/Church
+0x11 Sage's Cave
+0x12 Castle Cornelia
+0x13 Cornelia
+0x14 Cornelia Inn/Item Shops
+0x15 Cornelia Magic/Church
+0x16 Ice Cave
+0x17 Gaia
+0x18 Gaia Inn/Item Shops
+0x19 Gaia Magic/Church
+0x1A Citadel of Trials
+0x1B Mirage Tower
+0x1C Waterfall Cavern
+0x1D Dragon Caves
+0x1E Mt. Duergar
+0x1F Western Keep
+0x20 Marsh Cave
+0x21 Flying Fortress
+0x22 Matoya's Cave
+0x23 Pravoka
+0x24 Pravoka Inn/Item Shops
+0x25 Pravoka Magic/Church
+0x26 Melmond
+0x27 Melmond Inn/Item Shops
+0x28 Melmond Magic Shops
+0x29 Lufenia
+0x2A Lufenia Magic Shop
+0x2B Desert
+0x2C Caravan Interior
+0x2D Drawbridge
+0x2E Whisperwind Cove Entrance
+0x2F Healed Village
+0x30 Dark Forest
+0x31 Lava Shrine
+0x32 Flooded Village
+0x33 Shimmering Walkways Castle
+0x34 Cursed Village
+0x35 Undead Castle
+0x36 WW Cove - Lost Souls
+0x37 Mysidia
+0x38 Fairy Village
+0x39 Robot Village
+0x3A Floating Continent
+0x3B WW Cove - Hide&Seek Town

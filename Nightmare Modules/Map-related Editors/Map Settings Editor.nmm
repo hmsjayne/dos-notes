@@ -1,0 +1,55 @@
+1
+FF1 Map Settings Editor
+0x21F274
+212
+32
+Map List.txt
+NULL
+
+Map Tile Data Pointer (compressed)
+0
+4
+NEHU
+NULL
+
+Tileset ID
+4
+4
+NDHU
+Tilesets.txt
+
+Unknown
+8
+4
+NEHU
+NULL
+
+Text Pointer A
+12
+4
+NEHU
+NULL
+
+Text Pointer B
+16
+4
+NEHU
+NULL
+
+Text Pointer C
+20
+4
+NEHU
+NULL
+
+Door Data Pointer
+24
+4
+NEHU
+NULL
+
+Door Count
+28
+4
+NEHU
+NULL

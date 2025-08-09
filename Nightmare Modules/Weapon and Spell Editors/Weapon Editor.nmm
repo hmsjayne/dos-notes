@@ -1,0 +1,127 @@
+1
+Final Fantasy 1 Weapon Editor
+0x19F33C
+65
+28
+Weapon List.txt
+NULL
+
+Sorting Order
+0
+2
+NEHU
+NULL
+
+Equip (unpromoted)
+2
+1
+NEHU
+NULL
+
+Equip (promoted)
+3
+1
+NEHU
+NULL
+
+Attack
+4
+1
+NEDU
+NULL
+
+Accuracy
+5
+1
+NEDS
+NULL
+
+Evasion Modifier
+6
+1
+NEDS
+NULL
+
+Spell Cast
+7
+1
+NDHU
+Spells.txt
+
+Element
+8
+2
+NEHU
+NULL
+
+Family Effectiveness
+10
+1
+NEHU
+NULL
+
+Strength Mod
+11
+1
+NEDS
+NULL
+
+Stamina Mod
+12
+1
+NEDS
+NULL
+
+Agility Mod
+13
+1
+NEDS
+NULL
+
+Intelligence Mod
+14
+1
+NEDS
+NULL
+
+Critical Rate
+15
+1
+NEDU
+NULL
+
+Hp Mod (%)
+16
+1
+NEDU
+NULL
+
+MP Mod (%)
+17
+1
+NEDU
+NULL
+
+Unknown (1)
+18
+1
+NEHU
+NULL
+
+Unknown (1)
+19
+1
+NEHU
+NULL
+
+Purchase Cost
+20
+4
+NEDU
+NULL
+
+Selling Price
+24
+4
+NEDU
+NULL

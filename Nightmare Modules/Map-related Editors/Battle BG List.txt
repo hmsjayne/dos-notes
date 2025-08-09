@@ -1,0 +1,39 @@
+Fields
+Badlands
+Forest
+Burned Forest
+Deep Forest
+River
+Waterfall
+Lake
+Swamp
+Marsh
+Desert
+Ship
+Earth Cave
+Earth Cave Altar
+Sunken Shrine
+Sunken Shrine Altar
+Chaos Shrine
+Chaos Temple
+Chaos
+Giant's Cave
+Mt. Gulg
+Mt. Gulg Altar
+Ice Cave
+Citadel of Trials
+Mirage Tower
+Waterfall Cave
+Castle
+Marsh Cave
+Floating Fortress
+Floating Fortress Altar
+City
+Lava Shrine
+Dark Woods
+Sunset Plains
+Sunset Lake
+Sunset Forest
+Sunset Desert
+Sunset Marsh
+Sunset Swamp

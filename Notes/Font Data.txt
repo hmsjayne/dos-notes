@@ -1,0 +1,4 @@
+0x082B377C: GFX data for main (12x12) text font? Begins with [space]
+	+$00: Width of this character
+	+$01: ?
+	There follows the gfx data...

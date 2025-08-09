@@ -1,0 +1,7 @@
+Items given with the normal "give"/"take" are listed here: 0x2183B4
+
+ok so on initial examination 0xD is a multipurpose command used for interacting with chest contents
+when param +2 is 0x00, it will check if you've opened the chest and if so give the item therein and set the chest's flag
+if param +1 is 0x01 it will clear that chest's flag 
+probably used for the Soul of Chaos chests etc
+although, 0xD can also interact with other bitfields than the chest one

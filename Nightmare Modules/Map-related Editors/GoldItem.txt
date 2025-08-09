@@ -1,0 +1,3 @@
+2
+0x00 Gold (take previous bytes as amount)
+0x01 Item

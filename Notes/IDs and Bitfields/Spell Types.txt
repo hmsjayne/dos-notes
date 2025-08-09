@@ -1,0 +1,29 @@
+0x00 Warp/Exit
+0x01 Damage
+0x02 Damage (Undead only)
+0x03 Inflict negative status
+0x04 Hits down
+0x05 Morale down
+0x06 (Unused)
+0x07 Healing
+0x08 Cure negative status
+0x09 Defense up
+0x0A Increase Elemental resistance
+0x0B Attack, Hit Rate up
+0x0C Increase Hit Multiplier
+0x0D Attack up
+0x0E Evade% down
+0x0F HP Max, cure ailments
+0x10 Evade% up
+0x11 Nullify resistances
+0x12 Inflict status (<300HP = 100% success)
+0x13 Heal Fixed HP or MP
+	Heals HP, MP or both equal to the spell's Power 1.
+	Power 2 determines which to heal:
+		$01 - HP
+		$02 - MP
+		$03 - Both
+0x14 Boost Max HP
+0x15 Boost Max MP
+0x16 Hit Rate up
+0x17 Excalipur (damage = Power 1)

@@ -1,0 +1,67 @@
+1
+Final Fantasy 1 Spell Editor
+0x1A1980
+116
+16
+Spell List.txt
+NULL
+
+Usage
+0
+1
+NDHU
+Usage.txt
+
+Targeting
+1
+1
+NDHU
+Targeting.txt
+
+Stairstep Power/Status type
+2
+2
+NEDU
+NULL
+
+Element
+4
+2
+NEHU
+NULL
+
+Type
+6
+1
+NDHU
+Spell Type.txt
+
+Graphics
+7
+1
+NEHU
+NULL
+
+Accuracy
+8
+1
+NEDU
+NULL
+
+Spell Level (Unused?)
+9
+1
+NEDU
+NULL
+
+MP Cost
+10
+2
+NEDU
+NULL
+
+Price
+12
+4
+NEDU
+NULL
