@@ -27,12 +27,12 @@ There are 176 different event commands, many of which have variants within them
 	0x8 bytes long
 	$4: Offset to read next event from
 
-0x0D: Jump to one of two offsets?
+0x0D: Jump on chest content
 	0xC bytes long
-	$2: Some param
-	$3: Filler
-	$4: Jump dest #1
-	$8: Jump dest #2
+	$2: 0x0
+	$3: 0xff
+	$4: Chest empty jump address
+	$8: Inventory full jump address
 
 0x11: Music/sound-related commands
 	0x8 bytes long
@@ -200,6 +200,12 @@ There are 176 different event commands, many of which have variants within them
 0x60: ?Used in "Sarah stops you to give the Lute" event...
 	0x4 bytes
 	$2: param 1
+
+0x63: Prompt player yes/no and jump
+	0x8 bytes
+	$2: param (0x0 or 0x80)
+    $3: filler (0xff)
+	$4: address to jump to if the player chooses "No"
 
 0x76: Change NPC sprite?
 	0x8 bytes long
